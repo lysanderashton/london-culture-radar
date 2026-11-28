@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T16:52+00:00",
+  "updated_at": "2026-11-28T15:43+00:00",
   "events": [
     {
       "title": "The 90s: Art and Fashion",
@@ -57,7 +57,7 @@
       "price": null,
       "score": 80,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-11-27"
+      "source_checked_at": "2026-11-28"
     },
     {
       "title": "From Concept to Icon: A celebration of UCL’s Wilkins Building by the Survey of London",
@@ -100,7 +100,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -110,6 +109,24 @@
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/01/exhibitions",
       "image_credit": "Image from IanVisits event listing"
+    },
+    {
+      "title": "The Nutcracker Ballet",
+      "venue": "John McIntosh Arts Centre",
+      "category": "performance",
+      "family_friendly": false,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "opening_hours": "",
+      "verified_time": true,
+      "schedule_uncertain": false,
+      "description": "THE NUTCRACKER: A MAGICAL MULTIMEDIA BALLET EXPERIENCEStep into the enchanting world of The Nutcracker with London Ballet Theatre, where classical ballet meets immersive multimedia storytelling, live music and theatrical narration.\n\nFeaturi",
+      "url": "https://tickts.co.uk/events/the-nutcracker",
+      "image_url": "https://tickts.co.uk/storage/events/CVIuIab5oE9kLXunsB6JRbUQrujdNwjsHnhqEbg2.png",
+      "price": null,
+      "score": 73,
+      "source_type": "structured_feed:Tickts London",
+      "source_checked_at": "2026-11-28"
     },
     {
       "title": "The Unclassified",
@@ -129,7 +146,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -156,7 +172,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -183,7 +198,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -212,7 +226,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03"
@@ -238,7 +251,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -266,7 +278,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-02",
         "2026-12-03"
@@ -292,7 +303,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -321,7 +331,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-30",
         "2026-12-01",
@@ -349,7 +358,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -376,7 +384,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-03"
@@ -402,7 +409,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -430,7 +436,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -459,7 +464,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -512,7 +516,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -540,7 +543,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-01",
         "2026-12-02",
@@ -567,7 +569,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-01",
         "2026-12-02",
@@ -594,7 +595,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -623,7 +623,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-30",
         "2026-12-01",
@@ -651,7 +650,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -680,7 +678,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -709,7 +706,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -736,7 +732,7 @@
       "price": null,
       "score": 59,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-11-27"
+      "source_checked_at": "2026-11-28"
     },
     {
       "title": "Ce Roser: Running with the Sun, Works 1961-2014",
@@ -756,7 +752,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-01",
         "2026-12-02",
@@ -783,7 +778,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -812,7 +806,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -841,7 +834,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-03"
       ],
@@ -882,7 +874,7 @@
       "price": null,
       "score": 59,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-11-27"
+      "source_checked_at": "2026-11-28"
     },
     {
       "title": "Herbarium | Plants in a New Light",
@@ -902,7 +894,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03"
@@ -928,7 +919,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29"
       ],
@@ -953,7 +943,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -981,7 +970,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -1008,7 +996,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1037,7 +1024,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-30",
         "2026-12-01",
@@ -1065,7 +1051,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1094,7 +1079,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-30",
         "2026-12-01",
@@ -1122,7 +1106,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -1150,7 +1133,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
@@ -1177,7 +1159,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/11/26/exhibitions",
@@ -1201,7 +1182,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1230,7 +1210,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1259,7 +1238,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-01",
         "2026-12-02",
@@ -1286,7 +1264,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-12-02",
         "2026-12-03"
       ],
@@ -1311,7 +1288,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29"
       ],
@@ -1336,7 +1312,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-01",
         "2026-12-02",
@@ -1363,7 +1338,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1392,7 +1366,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
@@ -1419,7 +1392,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1448,7 +1420,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1477,7 +1448,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
@@ -1504,7 +1474,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1533,7 +1502,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1562,7 +1530,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-30",
         "2026-12-01",
@@ -1570,29 +1537,6 @@
         "2026-12-03"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/01/exhibitions",
-      "image_credit": "Image from IanVisits event listing"
-    },
-    {
-      "title": "After the Fire: Insurance, Finance & A Rebuilt City",
-      "venue": "Bank of England Museum, City of London",
-      "category": "art",
-      "family_friendly": false,
-      "start_date": "2026-11-26",
-      "end_date": "2026-11-27",
-      "opening_hours": "",
-      "verified_time": false,
-      "schedule_uncertain": true,
-      "description": "An exhibiiton looking at the early days of insurance companies that were set up in the aftermath of the Great Fire of London.",
-      "url": "https://www.ianvisits.co.uk/calendar/after-the-fire-insurance-finance-a-rebuilt-city-435010/",
-      "image_url": "https://8400e186.delivery.rocketcdn.me/calendar/wp-content/uploads/sites/5/2026/09/Screenshot-2026-09-24-at-11-10-28-After-the-fire-hero-1024x1024.jpg-JPEG-Image-1024-×-1024-pixels-–-Scaled-86.png",
-      "price": null,
-      "score": 58,
-      "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-11-26",
-      "calendar_dates": [
-        "2026-11-27"
-      ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/11/26/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1613,7 +1557,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1688,7 +1631,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1715,7 +1657,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -1743,7 +1684,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -1771,7 +1711,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1800,7 +1739,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1829,7 +1767,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -1856,7 +1793,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -1884,7 +1820,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
@@ -1912,7 +1847,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-30",
         "2026-12-02",
@@ -1939,7 +1873,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29"
       ],
@@ -1964,7 +1897,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -1993,7 +1925,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
@@ -2020,7 +1951,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -2048,7 +1978,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2077,7 +2006,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2106,7 +2034,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-03"
       ],
@@ -2131,7 +2058,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
@@ -2158,7 +2084,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2187,7 +2112,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2244,7 +2168,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-01",
         "2026-12-02",
@@ -2271,7 +2194,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -2299,7 +2221,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2328,7 +2249,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -2356,7 +2276,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2385,7 +2304,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2414,7 +2332,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2443,7 +2360,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2472,7 +2388,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -2499,7 +2414,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-01",
         "2026-12-02",
@@ -2526,7 +2440,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2555,7 +2468,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
@@ -2582,7 +2494,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
@@ -2635,7 +2546,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2689,7 +2599,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29"
       ],
@@ -2714,7 +2623,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2743,7 +2651,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
@@ -2770,7 +2677,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2799,7 +2705,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -2827,7 +2732,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-01",
         "2026-12-02",
@@ -2878,7 +2782,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-01",
         "2026-12-02",
@@ -2904,7 +2807,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -2930,7 +2832,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-30",
         "2026-12-01",
@@ -2957,7 +2858,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -2985,7 +2885,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3013,33 +2912,10 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
         "2026-12-03"
-      ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/11/26/exhibitions"
-    },
-    {
-      "title": "R. B. Kitaj: From Fragments 1958–1975",
-      "venue": "Piano Nobile, Notting Hill",
-      "category": "art",
-      "family_friendly": false,
-      "start_date": "2026-11-26",
-      "end_date": "2026-11-27",
-      "opening_hours": "",
-      "verified_time": false,
-      "schedule_uncertain": true,
-      "description": "With paintings, drawings and collages, this exhibition explores the unexpected ways that Kitaj combined source imagery in the early years of his career.",
-      "url": "https://www.ianvisits.co.uk/calendar/r-b-kitaj-from-fragments-1958-1975-435051/",
-      "image_url": null,
-      "price": null,
-      "score": 58,
-      "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-11-26",
-      "calendar_dates": [
-        "2026-11-27"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/11/26/exhibitions"
     },
@@ -3061,7 +2937,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3089,7 +2964,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -3116,7 +2990,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3144,7 +3017,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3172,7 +3044,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-02",
         "2026-12-03"
@@ -3197,7 +3068,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3225,7 +3095,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -3252,7 +3121,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-02",
         "2026-12-03"
@@ -3277,7 +3145,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3305,7 +3172,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3333,7 +3199,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3361,7 +3226,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-03"
@@ -3386,7 +3250,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3414,7 +3277,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3442,7 +3304,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-02",
@@ -3468,7 +3329,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3496,7 +3356,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -3522,7 +3381,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3550,7 +3408,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3578,7 +3435,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-30",
         "2026-12-01",
@@ -3605,7 +3461,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-12-02",
         "2026-12-03"
@@ -3630,7 +3485,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -3657,7 +3511,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3685,7 +3538,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29"
       ],
@@ -3709,7 +3561,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -3737,7 +3588,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
@@ -3764,7 +3614,6 @@
       "source_type": "date_calendar:IanVisits",
       "source_checked_at": "2026-11-26",
       "calendar_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -3788,7 +3637,7 @@
       "price": null,
       "score": 52,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-11-27"
+      "source_checked_at": "2026-11-28"
     },
     {
       "title": "Tribe n Vibe x Powered by Resonance",
@@ -3806,15 +3655,15 @@
       "price": null,
       "score": 52,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-11-27"
+      "source_checked_at": "2026-11-28"
     },
     {
       "title": "Waldorf Project Chapter Five/KAIHOGYO",
       "venue": "London (N1)",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-27",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
       "opening_hours": "",
       "verified_time": true,
       "schedule_uncertain": false,
@@ -3824,17 +3673,17 @@
       "price": null,
       "score": 52,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-11-27"
+      "source_checked_at": "2026-11-28"
     }
   ],
   "sources_checked": 90,
-  "fresh_events": 6,
+  "fresh_events": 7,
   "editorial_leads_checked": 60,
   "source_errors": [
     "official British Museum: HTTPError: HTTP Error 403: Forbidden",
     "official Southbank Centre: HTTPError: HTTP Error 403: Forbidden",
-    "official National Theatre: HTTPError: HTTP Error 403: Forbidden",
     "official Young Vic: HTTPError: HTTP Error 403: Forbidden",
+    "official National Theatre: HTTPError: HTTP Error 403: Forbidden",
     "official Hayward Gallery: HTTPError: HTTP Error 403: Forbidden",
     "official ICA: HTTPError: HTTP Error 404: Not Found",
     "official Wigmore Hall: HTTPError: HTTP Error 403: Forbidden",
@@ -3843,5 +3692,5 @@
     "editorial RSS https://www.ianvisits.co.uk/feed/: mismatched tag: line 93, column 2",
     "editorial lead https://www.culturerss.org/london/barbican_events.xml: HTTPError: HTTP Error 404: Not Found"
   ],
-  "notice": "Daily discovery: 6 source-dated events found across official, structured and editorial sources. Times and tickets are not always confirmed; check event links."
+  "notice": "Daily discovery: 7 source-dated events found across official, structured and editorial sources. Times and tickets are not always confirmed; check event links."
 }
