@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:16+00:00",
+  "updated_at": "2026-12-30T14:35+00:00",
   "events": [
     {
       "title": "The 90s: Art and Fashion",
@@ -42,12 +42,35 @@
       "image_credit": "Photo: Time Out"
     },
     {
+      "title": "From Concept to Icon: A celebration of UCL’s Wilkins Building by the Survey of London",
+      "venue": "UCL Art Museum, Euston",
+      "category": "art",
+      "family_friendly": false,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "opening_hours": "",
+      "verified_time": false,
+      "schedule_uncertain": false,
+      "description": "Discover the story of University College London’s iconic Wilkins Building in this architecture exhibition at the UCL Art Museum’s Prints & Drawings Room in Bloomsbury, London.",
+      "url": "https://www.ianvisits.co.uk/calendar/from-concept-to-icon-a-celebration-of-ucls-wilkins-building-by-the-survey-of-london-431753/",
+      "image_url": "https://8400e186.delivery.rocketcdn.me/calendar/wp-content/uploads/sites/5/2026/06/Screenshot-2026-06-16-at-11-29-26-drawing-facade-ucl-wilkins-building-lducs-4393-800x500.jpg-JPEG-Image-768-×-480-pixels.jpg",
+      "price": null,
+      "score": 73,
+      "source_type": "date_calendar:IanVisits",
+      "source_checked_at": "2026-12-30",
+      "calendar_dates": [
+        "2027-01-06"
+      ],
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/06/exhibitions",
+      "image_credit": "Image from IanVisits event listing"
+    },
+    {
       "title": "The Nue Black Aesthetic",
       "venue": "Design Museum, Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -57,18 +80,18 @@
       "price": null,
       "score": 73,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -76,7 +99,7 @@
       "venue": "Korean Cultural Centre UK, Trafalgar Square",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
+      "start_date": "2026-12-30",
       "end_date": "2026-12-31",
       "opening_hours": "",
       "verified_time": false,
@@ -87,13 +110,12 @@
       "price": null,
       "score": 73,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -102,7 +124,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-02",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -112,12 +134,13 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
-        "2027-01-02"
+        "2027-01-02",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -127,8 +150,8 @@
       "venue": "Imperial War Museum, Southwark",
       "category": "family",
       "family_friendly": true,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -138,18 +161,18 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -157,8 +180,8 @@
       "venue": "Wallace Collection, Marylebone High St",
       "category": "family",
       "family_friendly": true,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -168,18 +191,18 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -187,7 +210,7 @@
       "venue": "Czech Centre London, Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
+      "start_date": "2026-12-30",
       "end_date": "2026-12-31",
       "opening_hours": "",
       "verified_time": false,
@@ -198,13 +221,12 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -212,8 +234,8 @@
       "venue": "William Morris Gallery, Walthamstow",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -223,17 +245,17 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -242,7 +264,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-02",
-      "end_date": "2027-01-02",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -252,9 +274,10 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2027-01-02"
+        "2027-01-02",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/02/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -264,8 +287,8 @@
       "venue": "RAF Museum, Colindale",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -275,17 +298,17 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -293,8 +316,8 @@
       "venue": "London exhibition — see listing",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -304,15 +327,15 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -320,8 +343,8 @@
       "venue": "British Museum, Russell Square",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -331,18 +354,18 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -350,8 +373,8 @@
       "venue": "Royal Academy of Arts, Picadilly",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -361,17 +384,17 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -379,8 +402,8 @@
       "venue": "Courtauld Institute of Art, Strand",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -390,17 +413,17 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -408,8 +431,8 @@
       "venue": "The Postal Museum, Farringdon",
       "category": "family",
       "family_friendly": true,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -419,17 +442,17 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -438,7 +461,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -448,11 +471,12 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -462,8 +486,8 @@
       "venue": "Barbican Arts Centre, Barbican",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -473,17 +497,17 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -492,7 +516,7 @@
       "category": "performance",
       "family_friendly": false,
       "start_date": "2027-01-05",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -502,9 +526,10 @@
       "price": null,
       "score": 66,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -514,8 +539,8 @@
       "venue": "Guildhall Art Gallery and Roman Amphitheatre, City of London",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -525,17 +550,17 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -544,7 +569,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-04",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -554,10 +579,11 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -567,8 +593,8 @@
       "venue": "London exhibition — see listing",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -578,16 +604,16 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -595,8 +621,8 @@
       "venue": "London exhibition — see listing",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -606,16 +632,16 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -623,8 +649,8 @@
       "venue": "Tate Modern, Southwark",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -634,18 +660,18 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -653,8 +679,8 @@
       "venue": "Guildhall Art Gallery and Roman Amphitheatre, City of London",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -664,17 +690,17 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -682,8 +708,8 @@
       "venue": "Victoria and Albert (V&A) Museum, South Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -693,18 +719,18 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -712,8 +738,8 @@
       "venue": "Saatchi Gallery, Chelsea",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -723,17 +749,17 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -742,7 +768,7 @@
       "category": "performance",
       "family_friendly": false,
       "start_date": "2027-01-05",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -752,9 +778,10 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -765,7 +792,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-02",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -775,11 +802,12 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -789,8 +817,8 @@
       "venue": "The Royal Kennel Club art gallery, Picadilly",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -800,16 +828,16 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -817,8 +845,8 @@
       "venue": "Tate Modern, Southwark",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -828,18 +856,18 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -847,8 +875,8 @@
       "venue": "Canada House Gallery, St James",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -858,16 +886,16 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -886,7 +914,7 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2027-01-02",
@@ -900,8 +928,8 @@
       "venue": "Wallace Collection, Marylebone High St",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -911,18 +939,18 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -941,7 +969,7 @@
       "price": null,
       "score": 59,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-12-29"
+      "source_checked_at": "2026-12-30"
     },
     {
       "title": "NEW YEARS PREMIUM hosted by Sankoh Sounds",
@@ -977,15 +1005,15 @@
       "price": null,
       "score": 59,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-12-29"
+      "source_checked_at": "2026-12-30"
     },
     {
       "title": "Painting the French Riviera",
       "venue": "Royal Academy of Arts, Picadilly",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -995,17 +1023,17 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1014,7 +1042,7 @@
       "category": "performance",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-03",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1024,15 +1052,39 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
+      "image_credit": "Image from IanVisits event listing"
+    },
+    {
+      "title": "Queer Britain Art Award exhibition",
+      "venue": "Queer Britain, Kings Cross",
+      "category": "performance",
+      "family_friendly": false,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "opening_hours": "",
+      "verified_time": false,
+      "schedule_uncertain": false,
+      "description": "A display of art by queer people.",
+      "url": "https://www.ianvisits.co.uk/calendar/queer-britain-art-award-exhibition-437485/",
+      "image_url": "https://8400e186.delivery.rocketcdn.me/calendar/wp-content/uploads/sites/4/2024/02/queer-britain.jpg",
+      "price": null,
+      "score": 59,
+      "source_type": "date_calendar:IanVisits",
+      "source_checked_at": "2026-12-30",
+      "calendar_dates": [
+        "2027-01-06"
+      ],
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/06/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1040,8 +1092,8 @@
       "venue": "Victoria and Albert (V&A) Museum, South Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1051,18 +1103,18 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1070,8 +1122,8 @@
       "venue": "Fan Museum, Greenwich",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1081,15 +1133,15 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1097,8 +1149,8 @@
       "venue": "Somerset House, Strand",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1108,18 +1160,18 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1128,7 +1180,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-03",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1138,12 +1190,13 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -1153,8 +1206,8 @@
       "venue": "Victoria and Albert (V&A) Museum, South Kensington",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1164,18 +1217,18 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1183,8 +1236,8 @@
       "venue": "National Gallery, Trafalgar Square",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1194,17 +1247,17 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1212,8 +1265,8 @@
       "venue": "Natural History Museum, South Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1223,18 +1276,18 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1243,7 +1296,7 @@
       "category": "performance",
       "family_friendly": false,
       "start_date": "2027-01-02",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1253,12 +1306,13 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -1268,8 +1322,8 @@
       "venue": "National Gallery, Trafalgar Square",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1279,18 +1333,18 @@
       "price": null,
       "score": 59,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1298,8 +1352,8 @@
       "venue": "St Paul's Cathedral, City of London",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1309,17 +1363,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1327,8 +1381,8 @@
       "venue": "British Library, Camden",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1338,18 +1392,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1368,7 +1422,7 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-02",
         "2027-01-03"
@@ -1392,7 +1446,7 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-31",
         "2027-01-01",
@@ -1400,7 +1454,7 @@
         "2027-01-03",
         "2027-01-04"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/31/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/02/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1408,8 +1462,8 @@
       "venue": "British Library, Camden",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1419,17 +1473,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1437,8 +1491,8 @@
       "venue": "Hayward Gallery, Southwark",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1448,17 +1502,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1466,8 +1520,8 @@
       "venue": "London Mithraeum, City of London",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1477,16 +1531,16 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1494,8 +1548,8 @@
       "venue": "Science Museum, South Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1505,18 +1559,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1524,8 +1578,8 @@
       "venue": "Saatchi Gallery, Chelsea",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1535,18 +1589,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1554,8 +1608,8 @@
       "venue": "Dulwich Picture Gallery, Dulwich",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1565,18 +1619,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1584,7 +1638,7 @@
       "venue": "Kew Botanic Gardens, Richmond",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
+      "start_date": "2026-12-30",
       "end_date": "2027-01-03",
       "opening_hours": "",
       "verified_time": false,
@@ -1595,94 +1649,7 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
-      "calendar_dates": [
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-03"
-      ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
-      "image_credit": "Image from IanVisits event listing"
-    },
-    {
-      "title": "David Bailey - Time After Time",
-      "venue": "Leica Gallery, Mayfair",
-      "category": "performance",
-      "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
-      "opening_hours": "",
-      "verified_time": false,
-      "schedule_uncertain": false,
-      "description": "Leica Gallery London Shows early photographs of London by David Bailey.",
-      "url": "https://www.ianvisits.co.uk/calendar/david-bailey-time-after-time-436744/",
-      "image_url": "https://8400e186.delivery.rocketcdn.me/_images/maps/venues/3774.jpeg",
-      "price": null,
-      "score": 58,
-      "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
-      "calendar_dates": [
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-04",
-        "2027-01-05"
-      ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
-      "image_credit": "Image from IanVisits event listing"
-    },
-    {
-      "title": "Degrees of Disruption: Vera Molnar and Generative Art",
-      "venue": "Victoria and Albert (V&A) Museum, South Kensington",
-      "category": "performance",
-      "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
-      "opening_hours": "",
-      "verified_time": false,
-      "schedule_uncertain": false,
-      "description": "Her art both playfully and rigorously examined the threshold of perception, and the interplay between geometric abstraction and the use of computers.",
-      "url": "https://www.ianvisits.co.uk/calendar/degrees-of-disruption-vera-molnar-and-generative-art-436512/",
-      "image_url": "https://8400e186.delivery.rocketcdn.me/calendar/wp-content/uploads/sites/4/2024/02/victoria-and-albert-museum.jpg",
-      "price": null,
-      "score": 58,
-      "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
-      "calendar_dates": [
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-03",
-        "2027-01-04",
-        "2027-01-05"
-      ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
-      "image_credit": "Image from IanVisits event listing"
-    },
-    {
-      "title": "Dickensian London: The Magic Lantern City",
-      "venue": "Charles Dickens Museum, Clerkenwell",
-      "category": "art",
-      "family_friendly": false,
-      "start_date": "2026-12-30",
-      "end_date": "2027-01-03",
-      "opening_hours": "",
-      "verified_time": false,
-      "schedule_uncertain": false,
-      "description": "This exhibition explores the world of Dickens’s London and how inextricably linked the writer is with our perception of it.",
-      "url": "https://www.ianvisits.co.uk/calendar/dickensian-london-the-magic-lantern-city-435060/",
-      "image_url": "https://8400e186.delivery.rocketcdn.me/calendar/wp-content/uploads/sites/5/2026/09/dickens-cholera-exhibition-02.jpg",
-      "price": null,
-      "score": 58,
-      "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
@@ -1694,12 +1661,99 @@
       "image_credit": "Image from IanVisits event listing"
     },
     {
+      "title": "David Bailey - Time After Time",
+      "venue": "Leica Gallery, Mayfair",
+      "category": "performance",
+      "family_friendly": false,
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
+      "opening_hours": "",
+      "verified_time": false,
+      "schedule_uncertain": false,
+      "description": "Leica Gallery London Shows early photographs of London by David Bailey.",
+      "url": "https://www.ianvisits.co.uk/calendar/david-bailey-time-after-time-436744/",
+      "image_url": "https://8400e186.delivery.rocketcdn.me/_images/maps/venues/3774.jpeg",
+      "price": null,
+      "score": 58,
+      "source_type": "date_calendar:IanVisits",
+      "source_checked_at": "2026-12-30",
+      "calendar_dates": [
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06"
+      ],
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
+      "image_credit": "Image from IanVisits event listing"
+    },
+    {
+      "title": "Degrees of Disruption: Vera Molnar and Generative Art",
+      "venue": "Victoria and Albert (V&A) Museum, South Kensington",
+      "category": "performance",
+      "family_friendly": false,
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
+      "opening_hours": "",
+      "verified_time": false,
+      "schedule_uncertain": false,
+      "description": "Her art both playfully and rigorously examined the threshold of perception, and the interplay between geometric abstraction and the use of computers.",
+      "url": "https://www.ianvisits.co.uk/calendar/degrees-of-disruption-vera-molnar-and-generative-art-436512/",
+      "image_url": "https://8400e186.delivery.rocketcdn.me/calendar/wp-content/uploads/sites/4/2024/02/victoria-and-albert-museum.jpg",
+      "price": null,
+      "score": 58,
+      "source_type": "date_calendar:IanVisits",
+      "source_checked_at": "2026-12-30",
+      "calendar_dates": [
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06"
+      ],
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
+      "image_credit": "Image from IanVisits event listing"
+    },
+    {
+      "title": "Dickensian London: The Magic Lantern City",
+      "venue": "Charles Dickens Museum, Clerkenwell",
+      "category": "art",
+      "family_friendly": false,
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
+      "opening_hours": "",
+      "verified_time": false,
+      "schedule_uncertain": false,
+      "description": "This exhibition explores the world of Dickens’s London and how inextricably linked the writer is with our perception of it.",
+      "url": "https://www.ianvisits.co.uk/calendar/dickensian-london-the-magic-lantern-city-435060/",
+      "image_url": "https://8400e186.delivery.rocketcdn.me/calendar/wp-content/uploads/sites/5/2026/09/dickens-cholera-exhibition-02.jpg",
+      "price": null,
+      "score": 58,
+      "source_type": "date_calendar:IanVisits",
+      "source_checked_at": "2026-12-30",
+      "calendar_dates": [
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-06"
+      ],
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
+      "image_credit": "Image from IanVisits event listing"
+    },
+    {
       "title": "Drawn on the Western Front: Paul Sarrut and the Indian Army",
       "venue": "National Army Museum, Chelsea",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1709,17 +1763,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1727,8 +1781,8 @@
       "venue": "London exhibition — see listing",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1738,18 +1792,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1757,8 +1811,8 @@
       "venue": "Design Museum, Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1768,18 +1822,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1798,7 +1852,7 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-02"
       ],
@@ -1811,7 +1865,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-03",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1821,12 +1875,13 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -1836,8 +1891,8 @@
       "venue": "Victoria and Albert (V&A) Museum, South Kensington",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1847,18 +1902,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1866,7 +1921,7 @@
       "venue": "Tate Modern, Southwark",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
+      "start_date": "2026-12-30",
       "end_date": "2027-01-03",
       "opening_hours": "",
       "verified_time": false,
@@ -1877,16 +1932,15 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1894,7 +1948,7 @@
       "venue": "London exhibition — see listing",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
+      "start_date": "2026-12-30",
       "end_date": "2027-01-03",
       "opening_hours": "",
       "verified_time": false,
@@ -1905,16 +1959,15 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1923,7 +1976,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-05",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1933,9 +1986,10 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -1945,8 +1999,8 @@
       "venue": "Gunnersbury Park and Museum, Ealing",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1956,14 +2010,14 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -1971,8 +2025,8 @@
       "venue": "Kew Botanic Gardens, Richmond",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -1982,18 +2036,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2001,8 +2055,8 @@
       "venue": "Dulwich Picture Gallery, Dulwich",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2012,17 +2066,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2030,8 +2084,8 @@
       "venue": "Royal Academy of Arts, Picadilly",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2041,17 +2095,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2060,7 +2114,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-04",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2070,10 +2124,11 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -2083,8 +2138,8 @@
       "venue": "Tate Modern, Southwark",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2094,18 +2149,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2113,8 +2168,8 @@
       "venue": "Natural History Museum, South Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2124,18 +2179,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2143,8 +2198,8 @@
       "venue": "London exhibition — see listing",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2154,18 +2209,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2174,7 +2229,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-04",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2184,10 +2239,11 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -2198,7 +2254,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-03",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2208,13 +2264,14 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -2224,8 +2281,8 @@
       "venue": "Design Museum, Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2235,18 +2292,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2255,7 +2312,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-03",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2265,12 +2322,13 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -2281,7 +2339,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2291,12 +2349,13 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -2306,8 +2365,8 @@
       "venue": "Victoria and Albert (V&A) Museum, South Kensington",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2317,18 +2376,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2336,7 +2395,7 @@
       "venue": "London exhibition — see listing",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
+      "start_date": "2026-12-30",
       "end_date": "2026-12-31",
       "opening_hours": "",
       "verified_time": false,
@@ -2347,13 +2406,12 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2361,8 +2419,8 @@
       "venue": "Victoria and Albert (V&A) Museum, South Kensington",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2372,18 +2430,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2392,7 +2450,7 @@
       "category": "performance",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-03",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2402,13 +2460,14 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -2418,8 +2477,8 @@
       "venue": "Bankside Gallery, Southwark",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2429,17 +2488,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2447,8 +2506,8 @@
       "venue": "British Museum, Russell Square",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2458,18 +2517,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2477,8 +2536,8 @@
       "venue": "Hayward Gallery, Southwark",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2488,17 +2547,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2507,7 +2566,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-05",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2517,9 +2576,10 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -2529,8 +2589,8 @@
       "venue": "London exhibition — see listing",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2540,14 +2600,14 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2555,8 +2615,8 @@
       "venue": "Fashion and Textile Museum, Southwark",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2566,16 +2626,16 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2583,8 +2643,8 @@
       "venue": "Royal College of Physicians Museum, Camden",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2594,16 +2654,16 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2611,8 +2671,8 @@
       "venue": "HMS Belfast, Southwark",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2622,18 +2682,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2641,8 +2701,8 @@
       "venue": "The King's Gallery, Whitehall",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2652,18 +2712,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2672,7 +2732,7 @@
       "category": "performance",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-03",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2682,13 +2742,14 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -2698,8 +2759,8 @@
       "venue": "National Gallery, Trafalgar Square",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2709,18 +2770,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2728,8 +2789,8 @@
       "venue": "Barbican Arts Centre, Barbican",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2739,17 +2800,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2757,8 +2818,8 @@
       "venue": "Victoria and Albert (V&A) Museum, South Kensington",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2768,18 +2829,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2788,7 +2849,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-02",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2798,12 +2859,13 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
       "image_credit": "Image from IanVisits event listing"
@@ -2813,8 +2875,8 @@
       "venue": "Royal Academy of Arts, Picadilly",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2824,17 +2886,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions",
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions",
       "image_credit": "Image from IanVisits event listing"
     },
     {
@@ -2843,25 +2905,25 @@
       "category": "family",
       "family_friendly": true,
       "start_date": "2027-01-02",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
       "description": "Through photographs and archives, Snap Happy! celebrates the creativity, curiosity and distinctive perspectives of generations of young photographers.",
       "url": "https://www.ianvisits.co.uk/calendar/snap-happy-how-children-became-photographers-437513/",
-      "image_url": "https://8400e186.delivery.rocketcdn.me/calendar/wp-content/uploads/sites/4/2024/02/photographers-gallery.jpg",
+      "image_url": null,
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
-      "image_credit": "Image from IanVisits event listing"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions"
     },
     {
       "title": "Stolen! Theft in the archives",
@@ -2869,23 +2931,23 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-04",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
       "description": "An exhibition looking at items and ideas stolen from university archives.",
       "url": "https://www.ianvisits.co.uk/calendar/stolen-theft-in-the-archives-436751/",
-      "image_url": "https://8400e186.delivery.rocketcdn.me/calendar/wp-content/uploads/sites/5/2026/11/lse-library-stolen-01.jpg",
+      "image_url": null,
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions",
-      "image_credit": "Image from IanVisits event listing"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions"
     },
     {
       "title": "Susan Stockwell | Make-do and Mend",
@@ -2893,7 +2955,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-02",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2903,11 +2965,12 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
-        "2027-01-02"
+        "2027-01-02",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
@@ -2916,8 +2979,8 @@
       "venue": "Churchill War Rooms, Whitehall",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2927,26 +2990,26 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Tarek Atoui",
       "venue": "Tate Modern, Southwark",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2956,26 +3019,26 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Tenderness and Rage",
       "venue": "Wellcome Collection, Camden",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -2985,17 +3048,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "The 544: A photographic memorial",
@@ -3003,7 +3066,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-02",
-      "end_date": "2027-01-02",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3013,9 +3076,10 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2027-01-02"
+        "2027-01-02",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/02/exhibitions"
     },
@@ -3024,8 +3088,8 @@
       "venue": "Tate Britain, Pimlico",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3035,26 +3099,26 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "The Bayeux Tapestry",
       "venue": "British Museum, Russell Square",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3064,26 +3128,26 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "The Burberry Trench: Crafting an Icon",
       "venue": "Victoria and Albert (V&A) Museum, South Kensington",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3093,18 +3157,18 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "The Genie and Other Stories",
@@ -3122,21 +3186,21 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-31",
         "2027-01-02",
         "2027-01-03"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/31/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/02/exhibitions"
     },
     {
       "title": "The Music Is Black: A British Story",
       "venue": "V&A East Museum, Olympic Park",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3146,26 +3210,26 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Tim Walker's Fairyland: Love and Legends",
       "venue": "National Portrait Gallery, Soho",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3175,26 +3239,26 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Tradition/Rebellion",
       "venue": "Japan House London, Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3204,17 +3268,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Two Centuries Here: The UCL200 exhibition",
@@ -3222,7 +3286,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-01",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3232,11 +3296,12 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-01",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions"
     },
@@ -3245,8 +3310,8 @@
       "venue": "Tate Britain, Pimlico",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3256,25 +3321,25 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Visions of Nature: A mixed reality experience",
       "venue": "Natural History Museum, South Kensington",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
+      "start_date": "2026-12-30",
       "end_date": "2027-01-03",
       "opening_hours": "",
       "verified_time": false,
@@ -3285,16 +3350,15 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "We Go Way Back",
@@ -3302,7 +3366,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2026-12-30",
-      "end_date": "2027-01-02",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3312,12 +3376,13 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
-        "2027-01-02"
+        "2027-01-02",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
@@ -3326,8 +3391,8 @@
       "venue": "Foundling Museum, Clerkenwell",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3337,25 +3402,25 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Winifred Gill: A Bloomsbury Pioneer",
       "venue": "Courtauld Institute of Art, Strand",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3365,25 +3430,25 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Winter Light",
       "venue": "Southbank Centre, Southwark",
       "category": "performance",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3393,26 +3458,26 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Winter Past 2026",
       "venue": "Museum of the Home, Bethnal Green",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-05",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3422,17 +3487,17 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
-        "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
-      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/29/exhibitions"
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2026/12/30/exhibitions"
     },
     {
       "title": "Women’s Suffrage - A Shared European History",
@@ -3440,7 +3505,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-04",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3450,12 +3515,35 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions"
+    },
+    {
+      "title": "pixelated",
+      "venue": "London exhibition — see listing",
+      "category": "art",
+      "family_friendly": false,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "opening_hours": "",
+      "verified_time": false,
+      "schedule_uncertain": false,
+      "description": "While memories are pixelated, the body still remembers. twenty-seven works by gk-ave, twenty-seven pieces of memories and thoughts.",
+      "url": "https://www.ianvisits.co.uk/calendar/pixelated-437836/",
+      "image_url": null,
+      "price": null,
+      "score": 58,
+      "source_type": "date_calendar:IanVisits",
+      "source_checked_at": "2026-12-30",
+      "calendar_dates": [
+        "2027-01-06"
+      ],
+      "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/06/exhibitions"
     },
     {
       "title": "Éire in the East End",
@@ -3463,7 +3551,7 @@
       "category": "art",
       "family_friendly": false,
       "start_date": "2027-01-04",
-      "end_date": "2027-01-05",
+      "end_date": "2027-01-06",
       "opening_hours": "",
       "verified_time": false,
       "schedule_uncertain": false,
@@ -3473,10 +3561,11 @@
       "price": null,
       "score": 58,
       "source_type": "date_calendar:IanVisits",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "calendar_dates": [
         "2027-01-04",
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06"
       ],
       "date_evidence_url": "https://www.ianvisits.co.uk/calendar/date/2027/01/05/exhibitions"
     },
@@ -3496,7 +3585,7 @@
       "price": null,
       "score": 52,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-12-29"
+      "source_checked_at": "2026-12-30"
     },
     {
       "title": "Ethan and Toby’s party",
@@ -3514,7 +3603,7 @@
       "price": null,
       "score": 52,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-12-29"
+      "source_checked_at": "2026-12-30"
     },
     {
       "title": "London Music Showcase Presents: ACHILLES ROCK",
@@ -3532,7 +3621,7 @@
       "price": null,
       "score": 52,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-12-29"
+      "source_checked_at": "2026-12-30"
     },
     {
       "title": "MAYFAIR MANSION - New Years Weekend",
@@ -3568,7 +3657,7 @@
       "price": null,
       "score": 52,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-12-29"
+      "source_checked_at": "2026-12-30"
     },
     {
       "title": "SOPHISTICATS - NEW YEAR'S EVE PARTY",
@@ -3593,8 +3682,8 @@
       "venue": "London (N1)",
       "category": "art",
       "family_friendly": false,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "opening_hours": "",
       "verified_time": true,
       "schedule_uncertain": false,
@@ -3604,7 +3693,7 @@
       "price": null,
       "score": 52,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-12-29"
+      "source_checked_at": "2026-12-30"
     },
     {
       "title": "🎆 NEW YEARS EVE Comedy 🎇  730pm, Hammersmith (DECEMBER)",
@@ -3622,17 +3711,17 @@
       "price": null,
       "score": 52,
       "source_type": "structured_feed:Tickts London",
-      "source_checked_at": "2026-12-29"
+      "source_checked_at": "2026-12-30"
     }
   ],
   "sources_checked": 90,
-  "fresh_events": 130,
+  "fresh_events": 133,
   "editorial_leads_checked": 60,
   "source_errors": [
     "official Southbank Centre: HTTPError: HTTP Error 403: Forbidden",
-    "official National Theatre: HTTPError: HTTP Error 403: Forbidden",
     "official British Museum: HTTPError: HTTP Error 403: Forbidden",
     "official Young Vic: HTTPError: HTTP Error 403: Forbidden",
+    "official National Theatre: HTTPError: HTTP Error 403: Forbidden",
     "official Hayward Gallery: HTTPError: HTTP Error 403: Forbidden",
     "official ICA: HTTPError: HTTP Error 404: Not Found",
     "official Wigmore Hall: HTTPError: HTTP Error 403: Forbidden",
@@ -3640,5 +3729,5 @@
     "editorial RSS https://www.culturerss.org/london/va_museum.xml: HTTPError: HTTP Error 403: Forbidden",
     "editorial lead https://www.culturerss.org/london/barbican_events.xml: HTTPError: HTTP Error 404: Not Found"
   ],
-  "notice": "Daily discovery: 130 source-dated events found across official, structured and editorial sources. Times and tickets are not always confirmed; check event links."
+  "notice": "Daily discovery: 133 source-dated events found across official, structured and editorial sources. Times and tickets are not always confirmed; check event links."
 }
